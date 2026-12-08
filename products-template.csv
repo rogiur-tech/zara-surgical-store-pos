@@ -1,0 +1,4 @@
+sku,category,name,opening,cost,price,reorder
+SAMPLE-001,Diagnostics,Digital BP Machine (SAMPLE - edit me),10,1000,1200,3
+SAMPLE-002,Consumables,Surgical Gloves Box (SAMPLE - edit me),20,350,420,5
+SAMPLE-003,Consumables,Face Mask Box (SAMPLE - edit me),30,90,120,10
